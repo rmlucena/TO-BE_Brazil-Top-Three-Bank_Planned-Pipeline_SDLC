@@ -1,43 +1,43 @@
 # TO-BE_Brazil-Top-Three-Bank_Planned-Pipeline_SDLC
 BobLucena Team: TO-BE Brazil-Top-Three-Bank DevOps Planned Pipeline Workflow SDLC
 
-Protótipo desenvolvido para o **IBM Code Hackathon**, apresentando o desenho **TO-BE** (estado futuro) do fluxo de SDLC do pipeline de deploy mainframe de um dos três maiores bancos do Brasil, com foco no **Planned Pipeline**.
+Prototype developed for the **IBM Code Hackathon**, presenting the **TO-BE** (future state) design of the SDLC workflow for the mainframe deployment pipeline of one of Brazil's top three banks, focused on the **Planned Pipeline**.
 
-## 💡 Motivação
+## 💡 Motivation
 
-O pipeline **AS-IS** (estado atual) é altamente sujeito a erros: depende de mais de 13 transições manuais, múltiplos aprovadores humanos, um ciclo rígido de AUDIT + FREEZE e passos de conflito totalmente manuais — resultando em um processo lento e propenso a falhas.
+The **AS-IS** pipeline (current state) is highly error-prone: it relies on 13+ manual transitions, multiple human approvers, a rigid AUDIT + FREEZE cycle, and fully manual conflict-resolution steps — resulting in a slow, failure-prone process.
 
-Este protótipo demonstra como um redesenho **TO-BE**, orientado por automação máxima, qualidade "shift-left" e tratamento de erros orientado por políticas, pode reduzir o ciclo de entrega em cerca de **60%**, com apenas **3 ações humanas** em todo o fluxo.
+This prototype demonstrates how a **TO-BE** redesign, driven by maximum automation, shift-left quality, and policy-driven error handling, can reduce delivery cycle time by roughly **60%**, with only **3 human actions** across the entire flow.
 
-## 🎯 O que o protótipo resolve
+## 🎯 What the prototype solves
 
-- Elimina promoções manuais de ambiente, automatizando todas as transições de estado via gates de qualidade.
-- Substitui o mecanismo manual de AUDIT + FREEZE por um serviço automatizado de immutability lock.
-- Automatiza a validação de CHG (TRACK) e a resolução de conflitos não-quebrantes.
-- Move a checagem de qualidade (Hexavision) para o início do processo (pre-commit), antes de qualquer pacote entrar no pipeline.
-- Registra eventos estruturados de pass/fail no Jira para rastreabilidade e auditoria total.
+- Eliminates manual environment promotions by automating all state transitions through quality gates.
+- Replaces the manual AUDIT + FREEZE mechanism with an automated immutability lock service.
+- Automates CHG (TRACK) validation and non-breaking conflict resolution.
+- Moves the quality check (Hexavision) to the start of the process (pre-commit), before any package enters the pipeline.
+- Logs structured pass/fail events to Jira for full traceability and audit.
 
-## 🛠️ Tecnologia utilizada
+## 🛠️ Technology used
 
-- **IBM Bob** — IA agêntica usada para gerar, revisar e refinar o protótipo do fluxo TO-BE (arquitetura, documentação e artefatos visuais).
+- **IBM Bob** — Agentic AI used to generate, review, and refine the TO-BE workflow prototype (architecture, documentation, and visual artifacts).
 
-## 🎥 Demonstração
+## 🎥 Demo
 
-Este repositório contém a **demonstração em vídeo** mostrando como o protótipo foi criado com o IBM Bob, do levantamento do fluxo AS-IS até o desenho final do TO-BE.
+This repository contains a **video demonstration** showing how the prototype was built with IBM Bob, from mapping the AS-IS flow to the final TO-BE design.
 
-> 📹 *[Link para o vídeo será adicionado aqui]*
+> 📹 *[Video link to be added here]*
 
-## 📂 Conteúdo do repositório
+## 📂 Repository contents
 
-- Diagrama do fluxo AS-IS
-- Diagrama do fluxo TO-BE (Planned Pipeline)
-- Especificação SDLC do TO-BE
-- Resumo de novos pacotes de software / integrações necessárias para o TO-BE
-- Vídeo de demonstração da criação do protótipo
+- AS-IS flow diagram
+- TO-BE flow diagram (Planned Pipeline)
+- TO-BE SDLC specification
+- Summary of new software packages / integrations required for the TO-BE state
+- Video demonstration of the prototype's creation
 
-## 👤 Autor
+## 👤 Author
 
-Roberto — desenvolvedor COBOL/mainframe, projeto individual submetido ao IBM Code Hackathon.
+Roberto — COBOL/mainframe developer, individual submission to the IBM Code Hackathon.
 
 ---
-*Protótipo criado com o apoio do IBM Bob.*
+*Prototype built with the support of IBM Bob.*
